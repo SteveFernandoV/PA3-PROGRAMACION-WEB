@@ -1,0 +1,71 @@
+.detalle-noticia {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 40px 50px;
+  background: #86af9c;
+  color: #a88b8b;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.detalle-noticia:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.detalle-noticia img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 25px 0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  transition: transform 0.3s ease;
+}
+
+.detalle-noticia img:hover {
+  transform: scale(1.03);
+}
+
+.detalle-noticia h1 {
+  font-size: 3rem;
+  margin-bottom: px;
+}
+
+.detalle-noticia p {
+  font-size: 2.5rem;
+  line-height: 2.8;
+  margin-bottom: 20px;
+}
+
+.detalle-noticia small {
+  display: block;
+  font-size: 2.2rem;
+  color: #000000;
+  margin-top: 10px;
+}
+
+.btn-volver {
+  text-decoration: none;
+  font-weight: bold;
+  background: #0991bb;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.btn-volver:hover {
+  background: #0056b3;
+}
+
+.detalle-error, .detalle-cargando {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #ff5555;
+  margin-top: 50px;
+}
